@@ -1,15 +1,16 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.3'
+    }
+}
 
-apply plugin: 'com.android.application'
-
-android {
-    namespace 'com.aviator.predictor'
-    compileSdk 35
-
-    defaultConfig {
-        applicationId 'com.aviator.predictor'
-        minSdk 23
-        targetSdk 35
-        versionCode 1
-        versionName '1.0'
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
     }
 }
